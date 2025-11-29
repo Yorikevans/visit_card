@@ -1,0 +1,120 @@
+body
+{
+    padding: 0;
+    margin: 0;
+    background: url(images/back.webp) no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.container_about{
+    margin-top: 8%;
+    width: 1200px;
+    
+    background: rgba(86, 128, 121, 0.555);
+    border-radius: 10px;
+    backdrop-filter: blur(5px);
+}
+.container_about h1{
+    color: wheat;
+    padding-left: 20px;
+}
+.active_btn{
+    color: wheat !important;
+}
+#active{
+    display: flex;
+}
+.logo{
+display: flex;
+justify-content: space-between;
+}
+.about{
+    display: none;
+    padding: 5px;
+    color: antiquewhite;
+    padding-top: 60px;
+}
+.logo .info{
+    display: flex;
+    justify-content: center;
+    padding-left: 20px;
+    padding-left: 20px;
+    border-top-right-radius: 10px;
+    background: url(images/Rectangle\ 5.png) no-repeat;
+}
+.logo .info p{
+    font-size: 30px;
+    margin: 0 !important;   
+    padding-top: 10px;
+}
+.block_info .peh .p{
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.block_info{
+    display: flex;
+    justify-content: space-around;
+}
+.profil img{
+    width: 300px;
+}
+.block_info  .peh {
+    display: none;
+    gap: 15px;
+    justify-content: center;
+    flex-direction: column;
+    font-size: 28px;
+    color: rgb(0, 255, 157);
+    width: 722px;
+}
+.block_info .peh img{
+    width: 20px;
+}
+.contact img{
+    width: 120px;
+}
+.contact{
+    display: none;
+    align-items: center;
+    width: 722px;
+    justify-content: center;
+    align-items: center;;
+}
+#harc{
+    width: 150px;
+    height: 20px;
+    border: black solid 2px;
+}
+#harc_back_1, #harc_back_2, #harc_back_3, #harc_back_4, #harc_back_5{
+    height: 100%;
+    background: forestgreen no-repeat;
+}
+#harc_back_1{
+    width: 60%;
+}
+#harc_back_2{
+    width: 75%;
+}
+#harc_back_3{
+    width: 100%;
+}
+#harc_back_4{
+    width: 85%;
+}
+#harc_back_5{
+    width: 90%;
+}
+.phone{
+    font-size: 48px;
+    padding-left: 20px;
+    color: aquamarine;
+}
+.menu h1{
+    color: rgb(142, 122, 97);
+    cursor: pointer;
+}
